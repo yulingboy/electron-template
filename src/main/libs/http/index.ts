@@ -1,0 +1,1 @@
+export { HttpController } from './controller'

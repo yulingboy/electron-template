@@ -1,0 +1,77 @@
+@layer theme, base, antd, components, utilities;
+@import 'tailwindcss';
+
+/* 主题 CSS 变量 */
+@layer theme {
+  :root {
+    /* 主题色（动态修改） */
+    --primary-color: #1890ff;
+    --primary-rgb: 24, 144, 255;
+    --primary-hover: #40a9ff;
+    --primary-active: #096dd9;
+    --primary-dark: #0050b3;
+    
+    /* 不同透明度 */
+    --primary-50: rgba(24, 144, 255, 0.05);
+    --primary-100: rgba(24, 144, 255, 0.1);
+    --primary-200: rgba(24, 144, 255, 0.2);
+    --primary-400: rgba(24, 144, 255, 0.4);
+    --primary-600: rgba(24, 144, 255, 0.6);
+    --primary-800: rgba(24, 144, 255, 0.8);
+    
+    /* 渐变 */
+    --primary-gradient: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  }
+}
+
+/* 配置 Tailwind 使用主题变量 */
+@layer base {
+  /* 主题色工具类 */
+  .bg-primary {
+    background-color: var(--primary-color);
+  }
+
+  .bg-primary-50 {
+    background-color: var(--primary-50);
+  }
+
+  .bg-primary-100 {
+    background-color: var(--primary-100);
+  }
+
+  .bg-primary-gradient {
+    background: var(--primary-gradient);
+  }
+
+  .text-primary {
+    color: var(--primary-color);
+  }
+
+  .border-primary {
+    border-color: var(--primary-color);
+  }
+
+  .hover\:bg-primary:hover {
+    background-color: var(--primary-color);
+  }
+
+  .hover\:bg-primary-50:hover {
+    background-color: var(--primary-50);
+  }
+
+  .hover\:bg-primary-100:hover {
+    background-color: var(--primary-100);
+  }
+
+  .hover\:text-primary:hover {
+    color: var(--primary-color);
+  }
+
+  .active\:bg-primary-active:active {
+    background-color: var(--primary-active);
+  }
+
+  .shadow-primary {
+    box-shadow: 0 4px 15px var(--primary-400);
+  }
+}
